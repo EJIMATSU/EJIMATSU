@@ -78,7 +78,7 @@ https://live1.thaitvstream.com/play/siamnewstv/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="27" group-title="THAI Digital TV" tvg-logo="https://cms.dmpcdn.com/livetv/2026/02/27/27350760-13ae-11f1-b8cb-95cb418dab77_webp_original.webp",Thai Ch8
-https://prsmedia-mykojh.cdn.byteark.com/fleetstream/live/720p/index.m3u8?x_ark_access_id=fleet-1205&x_ark_auth_type=ark-v2&x_ark_expires=1796483769&x_ark_path_prefix=%2Ffleetstream%2Flive%2F&x_ark_signature=d3YEhqIaRgZQhLgDpPw3AA
+https://live-us1.thaimomo.com/live-as/cheight-1/chunklist_w534599728.m3u8
 
 #EXTINF:-1 tvg-chno="28" tvg-id="RamaChannel.th" tvg-logo="https://i.imgur.com/pnbzE2V.png" group-title="THAI Digital TV",Rama Channel
 https://ramach.ddns.net/live/ramalive/index.m3u8
