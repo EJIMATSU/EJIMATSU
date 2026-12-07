@@ -4,8 +4,8 @@
 #   Automatically update at: 2024-07-02T20:12 ICT
 
 
-#EXTINF:-1 tvg-chno="1" group-title="THAI Digital TV" tvg-id="SuwannabhumiChannel.th" tvg-logo="https://i.imgur.com/6AGKP0A.png" ,Suwannabhumi Channel
-https://live.bangkokstream.com:19360/suwannabhumi/suwannabhumi.m3u8
+#EXTINF:-1 tvg-chno="1" tvg-id="GoodIdeaTV.th" tvg-logo="https://i.imgur.com/ETgVyTy.png" group-title="Entertainment",Good Idea TV
+http://stream1.ai-net.net:1935/gtv1/_definst_/smil:gtv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="2" tvg-logo="https://cms.dmpcdn.com/livetv/2023/10/02/4a2afc60-60f1-11ee-a78e-f70ba0052fab_webp_original.webp" tvg-chno="2" group-title="THAI Digital TV" tvg-name="NBT 2HD",NBT
 https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8
@@ -39,7 +39,7 @@ https://live-iptv.cool-channel.com/cool/live-720P.m3u8
 #EXTINF:-1 tvg-chno="11" tvg-id="NBT11Central.th" tvg-logo="https://i.imgur.com/8hYQIxS.png" group-title="THAI Digital TV",NBT 11 Central
 https://cdn-edge.iiptvcdn.com/live_event/smil:6ee0-5126-0cee-7ba2-18b7.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="13" tvg-id="13SiamThai.th" tvg-logo="https://i.imgur.com/FvEp1S2.png" group-title="News",13 Siam Thai
+#EXTINF:-1 tvg-chno="1" tvg-id="13SiamThai.th" tvg-logo="https://i.imgur.com/FvEp1S2.png" group-title="News",13 Siam Thai
 https://live.x2.co.th/live/13livetv-th.m3u8
 
 
